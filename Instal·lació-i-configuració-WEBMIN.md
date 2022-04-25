@@ -25,8 +25,10 @@ Poasem l'usuari i la contrasenya del usuari root de la maquina per accedir
 ___****__****___
 
 Pas 7
-Anem a cambiar el port del servei per aixo anem a editar el següent arxiu /etc/webmin/miniserv.conf, on em de cambiar el 1 per un 0 a la linea ssh, aixi li diem que deixi d'utilitzar aquest.
-![image](https://user-images.githubusercontent.com/101897191/165144222-778da81a-a75b-45e0-afa6-6bab8c73bbc0.png)
+Anem a cambiar el port del servei per aixo anem a editar el següent arxiu /etc/webmin/miniserv.conf, on cambiem el port a la linea que diu listen.
+
+![image](https://user-images.githubusercontent.com/101897191/165146819-54cb0fac-5522-4475-bc85-20d0286a9f79.png)
+
 
 Pas 8
 Obrim webmin amb el nostre navegador i accedim a Webmin i  seleccionem Configuració de Webmin.
@@ -38,4 +40,5 @@ Clic a Port i adreces un cop aqui canviem el port 10000 “listen on port”, i 
 
 ![image](https://user-images.githubusercontent.com/101897191/165144979-6c4e4ec2-b246-4389-a9d1-8bcad898f5e8.png)
 
+Reiniciem servei amb systemctl restart webmin i entrem. Si no reiniciem el servei no funcionara.
 
