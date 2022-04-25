@@ -22,8 +22,6 @@ Pas 6
 Poasem l'usuari i la contrasenya del usuari root de la maquina per accedir
 ![image](https://user-images.githubusercontent.com/101897191/165139160-51d67c04-1af5-47a7-816f-fd5a5a593e81.png)
 
-___****__****___
-
 Pas 7
 Anem a cambiar el port del servei per aixo anem a editar el següent arxiu /etc/webmin/miniserv.conf, on cambiem el port a la linea que diu listen.
 
