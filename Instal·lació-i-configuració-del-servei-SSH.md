@@ -18,3 +18,12 @@ Recargar el servei ja que hem cambiat el port amb systemctl reload sshd.service
 
 ![image](https://user-images.githubusercontent.com/101897191/165991284-f6ea1c88-5c04-41e3-be33-8355765489a6.png)
 
+Pas 5
+Iniciem la conexio amb ssh amb shh -p 8004 localhost. Ens fara una pregunta per tenir una conexio mes segura;
+![image](https://user-images.githubusercontent.com/101897191/165996330-a2b779ea-d204-4232-8a55-51891b3a1ddc.png)
+
+Despres tornem a executar la comanda i posem el posword nostre del usuari i ja hauriem acabat.
+![image](https://user-images.githubusercontent.com/101897191/165996455-601e6628-e6a4-46bf-b7b2-2d4a7b2cfab7.png)
+
+
+
