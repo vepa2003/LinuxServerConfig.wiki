@@ -32,3 +32,8 @@ Obrim filezilla i posem l'ip del servidor, usuari i contrasenya
 ![image](https://user-images.githubusercontent.com/101897191/166296310-4bbb0845-7685-4a40-a573-4c51d482c1a6.png)
 
 Ens hem connectat amb l'usuari public creat "usupublic"
+
+![image](https://user-images.githubusercontent.com/101897191/166298520-c4c38734-d7be-45dd-a156-e13e2eb0d5de.png)
+
+Ens hem connectat amb l'usuari roger
+
