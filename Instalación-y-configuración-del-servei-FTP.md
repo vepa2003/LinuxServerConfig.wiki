@@ -11,9 +11,10 @@ Fem un nano del arxiu /etc/vsftpd.conf per cambiar el port i permetre l'acces an
 ![image](https://user-images.githubusercontent.com/101897191/166289306-f611ed34-6233-4e7d-aef8-a622a6e5a143.png)
 
 Pas 3
-Fem un nano del arxiu /etc/proftpd/proftpd.conf per cambiar el port 
+Fem un nano del arxiu /etc/vsftpd.conf per cambiar el port 
 
-![image](https://user-images.githubusercontent.com/101897191/166292262-87021d15-b0e2-493d-a25b-42c899b9e1c5.png)
+![image](https://user-images.githubusercontent.com/101897191/166296609-1c21ca38-f81d-4ca0-b524-09cef951944e.png)
+
 
 Pas 4
 Crear usuari public
