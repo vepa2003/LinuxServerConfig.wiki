@@ -8,5 +8,6 @@ Pas 2
 Copiem l'arxiu de configuracio per si acas
 ![image](https://user-images.githubusercontent.com/101897191/166000058-b69b70a4-0b6a-4f1a-9f45-623b72fc8e2b.png)
 
+Pas 3
 
 
