@@ -27,5 +27,3 @@ El descomprimim
 
 ![image](https://user-images.githubusercontent.com/101897191/166300978-6cd661e0-ddad-4954-87d9-ec28aff9964f.png)
 
-
-Pas 6
