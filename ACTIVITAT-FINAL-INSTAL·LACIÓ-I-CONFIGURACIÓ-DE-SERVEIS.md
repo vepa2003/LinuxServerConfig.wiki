@@ -1,1 +1,2 @@
-Per a cada servei realitzat he fet una pàgina wiki
+Per a cada servei realitzat he fet una pàgina wiki.
+
