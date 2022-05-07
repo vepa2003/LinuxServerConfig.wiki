@@ -15,7 +15,7 @@ Després d'això és moment d'assegurar la instal·lació de MySQL, per defecte 
 
 ![image](https://user-images.githubusercontent.com/101897191/165140188-5170c322-0b8a-466c-b580-1d6568f1c897.png)
 
-**Pas 4 **
+**Pas 4**
 Aqui si no volem cambiar la contrasenya del mysql posem n sino s
 
 ![image](https://user-images.githubusercontent.com/101897191/165141107-a677a615-0f9e-4c32-a7f2-a4a9d662215d.png)
